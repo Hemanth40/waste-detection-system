@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+build/
+dist/
+
+# Project specific
+backend/uploads/
+backend/waste_dataset/
+backend/yolov8x.pt
+*.DS_Store
